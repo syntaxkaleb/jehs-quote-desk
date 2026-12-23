@@ -1,0 +1,14 @@
+{
+  "db": {},
+  "downloads": {},
+  "mcp": {
+    "servers": [
+      {
+        "server": "Microsoft 365",
+        "tools": ["outlook_email_search", "read_resource", "sharepoint_search", "sharepoint_folder_search"]
+      }
+    ]
+  },
+  "sample": {},
+  "user": {}
+}
